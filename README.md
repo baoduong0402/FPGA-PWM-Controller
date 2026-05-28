@@ -11,7 +11,7 @@ Designed and implemented a highly modular, real-time Pulse Width Modulation (PWM
 
 ##  Hardware Architecture
 *(Block diagram)*
-![Top-Level Architecture](blockdiagram.drawio (1).png)
+![Top-Level Architecture](blockdiagram.drawio(1).png)
 
 ##  Synthesized RTL Schematic
 *(RTL)*
