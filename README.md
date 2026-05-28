@@ -9,19 +9,19 @@ Designed and implemented a highly modular, real-time Pulse Width Modulation (PWM
 * **Arithmetic Saturation Logic:** Hardware-level protection preventing register overflow/underflow during dynamic adjustments.
 * **High Efficiency:** Synthesized design consumes less than 1% of the total Adaptive Logic Modules (ALMs) with Positive Slack in Static Timing Analysis.
 
-## 🛠️ Hardware Architecture
-*(Hình ảnh Sơ đồ khối tổng thể)*
-![Top-Level Architecture](blockdiagram.drawio.png)
+##  Hardware Architecture
+*(Block diagram)*
+![Top-Level Architecture](blockdiagram.drawio (1).png)
 
-## 🖥️ Synthesized RTL Schematic
-*(Hình ảnh Mạch RTL)*
+##  Synthesized RTL Schematic
+*(RTL)*
 ![RTL Schematic](rtl-viewer.png)
 
-## 📊 Functional Verification
-*(Hình ảnh Waveform ModelSim)*
+##  Functional Verification
+*(Waveform ModelSim)*
 ![Simulation Waveform](zoom%20between%20cursors.png)
 
-## 🧰 Tools & Technologies
+##  Tools & Technologies
 * **HDL:** Verilog
 * **Logic Synthesis & STA:** Intel Quartus Prime
 * **Verification:** ModelSim
